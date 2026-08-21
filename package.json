@@ -1,0 +1,22 @@
+{
+  "name": "pi-context-manager",
+  "version": "1.0.0",
+  "description": "Graphical context inspector for Pi agent - visualize, trace and edit the context sent to the LLM",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "context",
+    "inspector",
+    "debug",
+    "visualization",
+    "echarts"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"],
+    "image": "https://raw.githubusercontent.com/DHcurry/pi-context-manager/main/docs/blueprint.jpg"
+  }
+}
